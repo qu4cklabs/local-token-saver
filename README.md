@@ -3,6 +3,8 @@
 > A free, open-source toolkit that helps AI coding assistants waste fewer cloud tokens by doing simple search, summary, and small-edit work on your own computer (even on modest laptops or older 4 GB GPUs).
 
 > **Important Note on Estimates:** All token savings percentages, monthly totals, and speed figures mentioned in this README or in the interactive estimator Space are **illustrative estimates** based on typical coding-agent workflows, not guaranteed benchmarks. Actual savings will vary depending on your codebase size, prompt style, hardware, and local model choice.
+> - Illustrative estimator baseline: ~264K tokens/day (~5.80M/month, ~48% end-to-end reduction when including cloud system-prompt and chat-history overhead).
+> - Observed personal telemetry (Dec 1-24, 2026, single setup): 933 local Ollama calls offloading 2,268,985 tokens.
 
 ---
 
@@ -116,9 +118,10 @@ PYTHONPATH=src python -m unittest discover -s tests -v
 
 ## License & Links
 
-MIT License. Built by **QuackLabs**.
+MIT License. Built by **[QuackLabs](https://github.com/qu4cklabs)**.
 
 - Website: [quacklabs.dev](https://quacklabs.dev)
+- Dev Blog: [quacklabs.dev/blog](https://quacklabs.dev/blog)
 - Interactive Space (Estimator & Overview): [huggingface.co/spaces/qu4cklabs/local-token-saver](https://huggingface.co/spaces/qu4cklabs/local-token-saver)
 - Hugging Face: [huggingface.co/qu4cklabs](https://huggingface.co/qu4cklabs)
 - LinkedIn: [linkedin.com/in/darcy-maloney](https://www.linkedin.com/in/darcy-maloney/)
