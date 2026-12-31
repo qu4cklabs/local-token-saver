@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-token-saver"
+version = "0.1.0"
+description = "Local-first Ollama router, 3-way hybrid code retriever, and indentation-tolerant surgical block patcher for AI coding agents."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "QuackLabs" }]
+keywords = ["ai", "llm", "ollama", "coding-agent", "rag", "token-saver", "mcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Build Tools",
+]
+
+[project.scripts]
+token-saver = "local_token_saver.cli:main"
+apply-blocks = "local_token_saver.apply_blocks:main"
+token-saver-mcp = "local_token_saver.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
