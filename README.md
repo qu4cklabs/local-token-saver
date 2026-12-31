@@ -126,3 +126,7 @@ MIT License. Built by **[QuackLabs](https://github.com/qu4cklabs)**.
 - Hugging Face: [huggingface.co/qu4cklabs](https://huggingface.co/qu4cklabs)
 - LinkedIn: [linkedin.com/in/darcy-maloney](https://www.linkedin.com/in/darcy-maloney/)
 - Contact: `contact@quacklabs.dev`
+- Ollama 3-Slot Modelfiles: [huggingface.co/qu4cklabs/ollama-3slot-modelfiles](https://huggingface.co/qu4cklabs/ollama-3slot-modelfiles)
+- Profiles & Telemetry Dataset: [huggingface.co/datasets/qu4cklabs/local-token-saver-profiles](https://huggingface.co/datasets/qu4cklabs/local-token-saver-profiles)
+- QuackLabs HF Org: [huggingface.co/qu4cklabs-org](https://huggingface.co/qu4cklabs-org)
+- Sibling QuackLabs Repos: [godot-smash](https://github.com/qu4cklabs/godot-smash) | [duck-hli](https://github.com/qu4cklabs/duck-hli)
