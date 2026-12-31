@@ -8,7 +8,7 @@
 
 ---
 
-## Part 1: In Plain English (For Everyone)
+## Overview
 
 Think of a cloud AI coding assistant like hiring a specialist by the word. Right now, most AI coding tools rack up unnecessary usage on three everyday habits:
 
@@ -24,7 +24,7 @@ Think of a cloud AI coding assistant like hiring a specialist by the word. Right
 
 ---
 
-## Part 2: Technical Details & AI Agent Setup (For Developers & Coding Agents)
+## Technical Details
 
 ### Core Modules (`src/local_token_saver/`)
 - **3-Way Hybrid Code Retriever (`indexer.py` + `retriever.py`):** SQLite WAL-mode index combining AST symbol matching (`1.6x`), SQLite FTS5 BM25 (`1.15x`), and optional Ollama `nomic-embed-text` semantic vectors (`1.0x`) via Reciprocal Rank Fusion (`k=30`). Includes automatic incremental catchup on edited files and an instant `--no-semantic` offline mode.
