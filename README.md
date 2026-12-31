@@ -109,6 +109,12 @@ Point your AI coding agent at [skills/token-saver-setup/SKILL.md](skills/token-s
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
-## License
+## License & Links
 
-MIT License. Built by [QuackLabs](https://github.com/qu4cklabs).
+MIT License. Built by **QuackLabs**.
+
+- Website: [quacklabs.dev](https://quacklabs.dev)
+- Interactive Space: [huggingface.co/spaces/qu4cklabs/local-token-saver](https://huggingface.co/spaces/qu4cklabs/local-token-saver)
+- Hugging Face: [huggingface.co/qu4cklabs](https://huggingface.co/qu4cklabs)
+- LinkedIn: [linkedin.com/in/darcy-maloney](https://www.linkedin.com/in/darcy-maloney/)
+- Contact: `contact@quacklabs.dev`
